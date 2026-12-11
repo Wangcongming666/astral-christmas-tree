@@ -4,7 +4,8 @@ node_modules/
 dist/
 .vercel/
 brag-output/
-release/
+release/*
+!release/星穹圣诞树-双击直接看.html
 *.log
 .env
 .env.*

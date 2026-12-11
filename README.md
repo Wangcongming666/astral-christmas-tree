@@ -4,6 +4,18 @@
 
 ---
 
+
+## 不会部署？下载后双击就能看
+
+**[点击下载单文件 HTML 版](https://github.com/Wangcongming666/astral-christmas-tree/raw/refs/heads/main/release/%E6%98%9F%E7%A9%B9%E5%9C%A3%E8%AF%9E%E6%A0%91-%E5%8F%8C%E5%87%BB%E7%9B%B4%E6%8E%A5%E7%9C%8B.html)**
+
+1. 下载 `星穹圣诞树-双击直接看.html`，保存到电脑。
+2. 双击文件，用 Chrome、Edge 或 Safari 打开，无需安装 Node.js 或配置服务器。
+3. 如果出现代码页面，请点击 GitHub 文件页右上角的 **Download raw file（下载原始文件）**，保存后再打开。
+
+精简版保留鼠标/触屏互动、飘雪、照片和烟花，不包含摄像头手势；手势功能请使用完整版 HTTPS 网站。
+
+
 ## 一、核心功能一览
 
 - **仪式感烟雾礼盒开场**：粉色缎面礼盒弹开 → 星光螺旋升空 → 紫粉体积烟雾底盘与 36 层横向烟雾树身凝聚 → 自下而上结晶为圣诞树与双瓣粒子爱心树冠 + 右侧 `Merry Christmas` 冬日寄语（点底部 `跳过` 可跳过，点底栏魔法棒图标或按 `B` 随时重播）。
