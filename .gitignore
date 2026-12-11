@@ -1,0 +1,13 @@
+.vercel
+.DS_Store
+node_modules/
+dist/
+.vercel/
+brag-output/
+release/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
